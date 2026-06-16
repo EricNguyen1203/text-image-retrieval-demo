@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+outputs/milvus/
+.kagglehub/
+flickr8k/
+flickr8k.zip
+*.zip
+data/processed/*.npy
+data/processed/*.csv
